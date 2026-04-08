@@ -1,0 +1,15 @@
+name: disaster-response-env
+
+description: AI Disaster Resource Allocation Environment
+
+version: 1.0
+
+entry_point: environment:DisasterEnv
+
+tasks:
+  - name: easy
+    num_locations: 2
+  - name: medium
+    num_locations: 4
+  - name: hard
+    num_locations: 6
